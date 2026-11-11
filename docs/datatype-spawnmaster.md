@@ -10,29 +10,29 @@ Returns information about spawns
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='int', name='Search') }}
+/// member | int Search
+Returns the number of search strings.
+///
 
-:   Returns the number of search strings.
+/// member | int UpList
+Returns the number of spawns currently up that matches the search.
+///
 
-### {{ renderMember(type='int', name='UpList') }}
+/// member | int DownList
+Returns the number of spawn killed/despawned that matches the search.
+///
 
-:   Returns the number of spawns currently up that matches the search.
+/// member | string Version
+Returns the Version of MQ2SpawnMaster
+///
 
-### {{ renderMember(type='int', name='DownList') }}
+/// member | string LastMatch
+Returns the name of the last spawn that popped matching the list.
+///
 
-:   Returns the number of spawn killed/despawned that matches the search.
-
-### {{ renderMember(type='string', name='Version') }}
-
-:   Returns the Version of MQ2SpawnMaster
-
-### {{ renderMember(type='string', name='LastMatch') }}
-
-:   Returns the name of the last spawn that popped matching the list.
-
-### {{ renderMember(type='bool', name='HasTarget') }}
-
-:   Returns if your target matches a spawn in your list
+/// member | bool HasTarget
+Returns if your target matches a spawn in your list
+///
 
 <!--dt-members-end-->
 

@@ -10,9 +10,9 @@ Holds a data type of the same name which is more interesting
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='SpawnMaster', name='SpawnMaster') }}
-
-:   Returns TRUE if spawnmaster is enabled, FALSE if it's disabled
+/// member | SpawnMaster SpawnMaster
+Returns TRUE if spawnmaster is enabled, FALSE if it's disabled
+///
 
 <!--tlo-forms-end-->
 
